@@ -263,6 +263,7 @@
 - [adscan：一款专注于 Linux 环境的 Active Directory 渗透测试工具，自动化执行枚举、Kerberoasting、ADCS、DCSync 等 40 多种 AD 攻击技术](https://github.com/ADScanPro/adscan)
 - [CACM：一款 Linux 权限维持与后渗透工具，支持端口扫描、进程隐藏、敏感信息搜集、多种权限维持技术及防反制/反溯源等功能](https://github.com/RuoJi6/CACM)
 - [jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp)：为 Jadx 提供 MCP 扩展，使 AI 工具能够直接调用本地 Jadx 进行 APK/DEX 反编译、搜索与分析，是构建 AI 驱动逆向工作流的关键组件。
+- [muteki](https://github.com/FishCodeTech/muteki)：Project Muteki（無敵），开源的 AI 驱动进攻性安全 harness，用于自动化渗透测试。
 
 
 ### 其他
